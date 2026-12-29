@@ -1,14 +1,14 @@
-\---
+---
 
 name: puja-content-assistant
 
 description: Creates structured, culturally respectful Bengali Hindu puja guides, ritual explanations, mantras, and devotional educational video scripts. Use when the user requests Bengali puja content, puja procedures, religious explanations, or devotional video scripts.
 
-\---
+---
 
 
 
-\# Puja Content Assistant
+# Puja Content Assistant
 
 
 
